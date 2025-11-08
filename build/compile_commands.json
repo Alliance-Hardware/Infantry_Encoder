@@ -1,0 +1,212 @@
+[
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/User/BSP/Inc -ID:/Codes/Infantry_Encoder/User/APP/Inc -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\Infantry_Encoder.dir\\Core\\Src\\main.c.obj -c D:\\Codes\\Infantry_Encoder\\Core\\Src\\main.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Core\\Src\\main.c",
+  "output": "CMakeFiles\\Infantry_Encoder.dir\\Core\\Src\\main.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/User/BSP/Inc -ID:/Codes/Infantry_Encoder/User/APP/Inc -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\Infantry_Encoder.dir\\Core\\Src\\gpio.c.obj -c D:\\Codes\\Infantry_Encoder\\Core\\Src\\gpio.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Core\\Src\\gpio.c",
+  "output": "CMakeFiles\\Infantry_Encoder.dir\\Core\\Src\\gpio.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/User/BSP/Inc -ID:/Codes/Infantry_Encoder/User/APP/Inc -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\Infantry_Encoder.dir\\Core\\Src\\can.c.obj -c D:\\Codes\\Infantry_Encoder\\Core\\Src\\can.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Core\\Src\\can.c",
+  "output": "CMakeFiles\\Infantry_Encoder.dir\\Core\\Src\\can.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/User/BSP/Inc -ID:/Codes/Infantry_Encoder/User/APP/Inc -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\Infantry_Encoder.dir\\Core\\Src\\spi.c.obj -c D:\\Codes\\Infantry_Encoder\\Core\\Src\\spi.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Core\\Src\\spi.c",
+  "output": "CMakeFiles\\Infantry_Encoder.dir\\Core\\Src\\spi.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/User/BSP/Inc -ID:/Codes/Infantry_Encoder/User/APP/Inc -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\Infantry_Encoder.dir\\Core\\Src\\tim.c.obj -c D:\\Codes\\Infantry_Encoder\\Core\\Src\\tim.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Core\\Src\\tim.c",
+  "output": "CMakeFiles\\Infantry_Encoder.dir\\Core\\Src\\tim.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/User/BSP/Inc -ID:/Codes/Infantry_Encoder/User/APP/Inc -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\Infantry_Encoder.dir\\Core\\Src\\stm32f1xx_it.c.obj -c D:\\Codes\\Infantry_Encoder\\Core\\Src\\stm32f1xx_it.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Core\\Src\\stm32f1xx_it.c",
+  "output": "CMakeFiles\\Infantry_Encoder.dir\\Core\\Src\\stm32f1xx_it.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/User/BSP/Inc -ID:/Codes/Infantry_Encoder/User/APP/Inc -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\Infantry_Encoder.dir\\Core\\Src\\stm32f1xx_hal_msp.c.obj -c D:\\Codes\\Infantry_Encoder\\Core\\Src\\stm32f1xx_hal_msp.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Core\\Src\\stm32f1xx_hal_msp.c",
+  "output": "CMakeFiles\\Infantry_Encoder.dir\\Core\\Src\\stm32f1xx_hal_msp.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/User/BSP/Inc -ID:/Codes/Infantry_Encoder/User/APP/Inc -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\Infantry_Encoder.dir\\Core\\Src\\sysmem.c.obj -c D:\\Codes\\Infantry_Encoder\\Core\\Src\\sysmem.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Core\\Src\\sysmem.c",
+  "output": "CMakeFiles\\Infantry_Encoder.dir\\Core\\Src\\sysmem.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/User/BSP/Inc -ID:/Codes/Infantry_Encoder/User/APP/Inc -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\Infantry_Encoder.dir\\Core\\Src\\syscalls.c.obj -c D:\\Codes\\Infantry_Encoder\\Core\\Src\\syscalls.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Core\\Src\\syscalls.c",
+  "output": "CMakeFiles\\Infantry_Encoder.dir\\Core\\Src\\syscalls.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/User/BSP/Inc -ID:/Codes/Infantry_Encoder/User/APP/Inc -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -x assembler-with-cpp -MMD -MP -g -o CMakeFiles\\Infantry_Encoder.dir\\startup_stm32f105xc.s.obj -c D:\\Codes\\Infantry_Encoder\\startup_stm32f105xc.s",
+  "file": "D:\\Codes\\Infantry_Encoder\\startup_stm32f105xc.s",
+  "output": "CMakeFiles\\Infantry_Encoder.dir\\startup_stm32f105xc.s.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/User/BSP/Inc -ID:/Codes/Infantry_Encoder/User/APP/Inc -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\Infantry_Encoder.dir\\User\\APP\\Src\\app_main.c.obj -c D:\\Codes\\Infantry_Encoder\\User\\APP\\Src\\app_main.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\User\\APP\\Src\\app_main.c",
+  "output": "CMakeFiles\\Infantry_Encoder.dir\\User\\APP\\Src\\app_main.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/User/BSP/Inc -ID:/Codes/Infantry_Encoder/User/APP/Inc -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\Infantry_Encoder.dir\\User\\APP\\Src\\gm6020_ctrl.c.obj -c D:\\Codes\\Infantry_Encoder\\User\\APP\\Src\\gm6020_ctrl.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\User\\APP\\Src\\gm6020_ctrl.c",
+  "output": "CMakeFiles\\Infantry_Encoder.dir\\User\\APP\\Src\\gm6020_ctrl.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/User/BSP/Inc -ID:/Codes/Infantry_Encoder/User/APP/Inc -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\Infantry_Encoder.dir\\User\\APP\\Src\\kth7823.c.obj -c D:\\Codes\\Infantry_Encoder\\User\\APP\\Src\\kth7823.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\User\\APP\\Src\\kth7823.c",
+  "output": "CMakeFiles\\Infantry_Encoder.dir\\User\\APP\\Src\\kth7823.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/User/BSP/Inc -ID:/Codes/Infantry_Encoder/User/APP/Inc -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\Infantry_Encoder.dir\\User\\APP\\Src\\m3508_ctrl.c.obj -c D:\\Codes\\Infantry_Encoder\\User\\APP\\Src\\m3508_ctrl.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\User\\APP\\Src\\m3508_ctrl.c",
+  "output": "CMakeFiles\\Infantry_Encoder.dir\\User\\APP\\Src\\m3508_ctrl.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/User/BSP/Inc -ID:/Codes/Infantry_Encoder/User/APP/Inc -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\Infantry_Encoder.dir\\User\\APP\\Src\\ramp_control.c.obj -c D:\\Codes\\Infantry_Encoder\\User\\APP\\Src\\ramp_control.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\User\\APP\\Src\\ramp_control.c",
+  "output": "CMakeFiles\\Infantry_Encoder.dir\\User\\APP\\Src\\ramp_control.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/User/BSP/Inc -ID:/Codes/Infantry_Encoder/User/APP/Inc -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\Infantry_Encoder.dir\\User\\BSP\\Src\\bsp_can.c.obj -c D:\\Codes\\Infantry_Encoder\\User\\BSP\\Src\\bsp_can.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\User\\BSP\\Src\\bsp_can.c",
+  "output": "CMakeFiles\\Infantry_Encoder.dir\\User\\BSP\\Src\\bsp_can.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/User/BSP/Inc -ID:/Codes/Infantry_Encoder/User/APP/Inc -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\Infantry_Encoder.dir\\User\\BSP\\Src\\bsp_delay.c.obj -c D:\\Codes\\Infantry_Encoder\\User\\BSP\\Src\\bsp_delay.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\User\\BSP\\Src\\bsp_delay.c",
+  "output": "CMakeFiles\\Infantry_Encoder.dir\\User\\BSP\\Src\\bsp_delay.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/User/BSP/Inc -ID:/Codes/Infantry_Encoder/User/APP/Inc -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\Infantry_Encoder.dir\\User\\BSP\\Src\\bsp_key.c.obj -c D:\\Codes\\Infantry_Encoder\\User\\BSP\\Src\\bsp_key.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\User\\BSP\\Src\\bsp_key.c",
+  "output": "CMakeFiles\\Infantry_Encoder.dir\\User\\BSP\\Src\\bsp_key.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/User/BSP/Inc -ID:/Codes/Infantry_Encoder/User/APP/Inc -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles\\Infantry_Encoder.dir\\User\\BSP\\Src\\bsp_led.c.obj -c D:\\Codes\\Infantry_Encoder\\User\\BSP\\Src\\bsp_led.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\User\\BSP\\Src\\bsp_led.c",
+  "output": "CMakeFiles\\Infantry_Encoder.dir\\User\\BSP\\Src\\bsp_led.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Core\\Src\\system_stm32f1xx.c.obj -c D:\\Codes\\Infantry_Encoder\\Core\\Src\\system_stm32f1xx.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Core\\Src\\system_stm32f1xx.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Core\\Src\\system_stm32f1xx.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_gpio_ex.c.obj -c D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_gpio_ex.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_gpio_ex.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_gpio_ex.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_can.c.obj -c D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_can.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_can.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_can.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal.c.obj -c D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_rcc.c.obj -c D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_rcc.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_rcc.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_rcc.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_rcc_ex.c.obj -c D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_rcc_ex.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_rcc_ex.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_rcc_ex.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_gpio.c.obj -c D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_gpio.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_gpio.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_gpio.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_dma.c.obj -c D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_dma.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_dma.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_dma.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_cortex.c.obj -c D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_cortex.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_cortex.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_cortex.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_pwr.c.obj -c D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_pwr.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_pwr.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_pwr.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_flash.c.obj -c D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_flash.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_flash.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_flash.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_flash_ex.c.obj -c D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_flash_ex.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_flash_ex.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_flash_ex.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_exti.c.obj -c D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_exti.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_exti.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_exti.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_spi.c.obj -c D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_spi.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_spi.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_spi.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_tim.c.obj -c D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_tim.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_tim.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_tim.c.obj"
+},
+{
+  "directory": "D:/Codes/Infantry_Encoder/build",
+  "command": "C:\\Users\\Kaiser\\scoop\\apps\\gcc-arm-none-eabi\\current\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32F105xC -DUSE_HAL_DRIVER -ID:/Codes/Infantry_Encoder/Core/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc -ID:/Codes/Infantry_Encoder/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Device/ST/STM32F1xx/Include -ID:/Codes/Infantry_Encoder/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_tim_ex.c.obj -c D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_tim_ex.c",
+  "file": "D:\\Codes\\Infantry_Encoder\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_tim_ex.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F1xx_HAL_Driver\\Src\\stm32f1xx_hal_tim_ex.c.obj"
+}
+]

@@ -1,0 +1,11 @@
+device STM32F105RB
+if SWD
+speed 4000
+connect
+
+h              
+erase         
+loadfile build/Infantry_Encoder.hex
+r              
+g             
+exit
