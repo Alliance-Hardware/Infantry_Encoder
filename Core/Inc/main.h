@@ -57,7 +57,7 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
-#define TIM6_ARR 100-1
+#define TIM6_ARR 10000-1
 #define TIM3_ARR 1000-1
 #define TIM1_ARR 1000-1
 #define KEY_Pin GPIO_PIN_12

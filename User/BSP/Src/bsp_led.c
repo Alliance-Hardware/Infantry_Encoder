@@ -211,8 +211,8 @@ void BSP_LED_Status(LED_ID led_id, LED_MODE mode) {
 void BSP_BreathLED_InitConfig(void) {
   // 初始化 LED 配置
   // 独立设置 LED 模式
-  BSP_LED_Status(LED_YELLOW, LED_FLASH_SLOW); // 黄色 LED 呼吸
-  BSP_LED_Status(LED_GREEN, LED_BREATH);      // 绿色 LED 慢闪
+  BSP_LED_Status(LED_YELLOW, LED_OFF);   // 黄色 LED
+  BSP_LED_Status(LED_GREEN, LED_BREATH); // 绿色 LED
   BSP_LED_SetBrightnessLevel(LED_GREEN, 15);
   BSP_LED_SetBrightnessLevel(LED_YELLOW, 100);
 }

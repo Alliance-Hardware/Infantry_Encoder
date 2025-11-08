@@ -1,6 +1,7 @@
 #include "bsp_delay.h"
 #include "main.h"
 #include "spi.h"
+#include "stm32f1xx_hal.h"
 #include "stm32f1xx_hal_tim.h"
 #include "tim.h"
 
@@ -8,9 +9,10 @@
 #include "app_main.h"
 #include "bsp_can.h"
 #include "bsp_led.h"
+#include "key_logic.h"
 #include "kth7823.h"
 #include "m3508_ctrl.h"
-#include "ramp_control.h"
+
 //
 #ifndef MOTOR_CTRL_DT
 
@@ -64,6 +66,8 @@ void App_Main_Init(void) {
   // 初始化 LED 硬件
   BSP_BreathLED_Init();
   BSP_BreathLED_InitConfig();
+  // 按键初始化
+  Key_Logic_Init();
   //
   HAL_TIM_Base_Start_IT(&htim3);
   HAL_TIM_Base_Start_IT(&htim6);
@@ -78,7 +82,7 @@ void App_Main_Loop(void) {
 /**
  * @brief  定时器中断回调函数
  * @retval  灯光状态机更新
- * @retval
+ * @retval  电机控制周期
  * @retval
  */
 void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim) {
@@ -93,5 +97,6 @@ void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim) {
     M3508_PIDCalculate();
     M3508_SendAll();
   } else if (htim->Instance == TIM6) {
+    Key_Logic_Task();
   }
 }
