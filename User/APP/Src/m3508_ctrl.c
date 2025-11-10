@@ -68,7 +68,27 @@ void M3508_Init(M3508_Handle_t *motor, uint8_t id,
   motor->speed_err_last = 0.0f;
   motor->speed_integral = 0.0f;
 }
+/**
+ * @brief 在运行时更改电机句柄对应的电机ID。
+ *
+ * 注意：此函数仅更新软件结构体中的ID，不发送任何CAN指令。
+ * 新ID必须在1到8的有效范围内。
+ *
+ * @param motor 要更改ID的电机句柄。
+ * @param new_id 新的电机ID (1-8)。
+ * @return int8_t 0: 成功 (Success), -1: 失败 (Failure - Invalid parameter)。
+ */
+uint8_t M3508_ChangeMotorId(M3508_Handle_t *motor, uint8_t new_id) {
+  // 检查电机句柄是否有效以及新ID是否在1到8的范围内
+  if (motor == NULL || new_id < 1 || new_id > 8) {
+    return -1; // 参数无效
+  }
 
+  // 更新电机句柄中的ID
+  motor->id = new_id;
+
+  return 0; // 成功
+}
 /**
  * @brief 设置控制模式
  */

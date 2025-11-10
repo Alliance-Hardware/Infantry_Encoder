@@ -2,12 +2,14 @@
 #include "app_flash.h"
 #include "bsp_key.h"
 #include "bsp_led.h"
+#include "m3508_ctrl.h"
 #include "main.h" // 引入 HAL_GetTick()
 // 点按计数模式下的超时时间（例如：2000ms内无点按则认为点按停止）
 #define KEY_TAP_TIMEOUT_MS 2000
 // 外部声明全局按键句柄
 extern Key_Handle_t g_key;
-
+//
+extern M3508_Handle_t motor1;
 // --- Key Logic 状态变量 ---
 typedef enum {
   KEY_MODE_NORMAL = 0,  // 正常模式 (黄灯呼吸)
@@ -32,12 +34,12 @@ static void Key_Logic_ExitCountingMode(uint8_t event_triggered) {
 
   // 1. 启动绿灯周期性闪烁来反馈点按次数
   if (g_tap_count > 0) {
-    // 配置闪烁：最多显示 10 次点按
+    // 配置闪烁：最多显示 8 次点按
     LED_CountedFlash_Config_t flash_cfg = {
-        .flash_count = (g_tap_count > 10) ? 10 : (uint16_t)g_tap_count,
-        .flash_on_time = 100,  // 亮 150ms
-        .flash_off_time = 100, // 灭 150ms
-        .cycle_off_time = 1000 // 每次闪烁循环后，熄灭 1.5 秒
+        .flash_count = (g_tap_count > 8) ? 8 : (uint16_t)g_tap_count,
+        .flash_on_time = 100,  // 亮 100ms
+        .flash_off_time = 100, // 灭 100ms
+        .cycle_off_time = 1500 // 每次闪烁循环后，熄灭 1.5 秒
     };
     // 绿灯按照设置模式中按键按下的次数周期性闪烁
     BSP_LED_SetCountedFlash(LED_GREEN, &flash_cfg);
@@ -59,6 +61,7 @@ static void Key_Logic_ExitCountingMode(uint8_t event_triggered) {
   App_Flash_WriteData(g_tap_count);
   g_tap_count = 0; // 清零计数器
   App_Flash_ReadAndLoad();
+  M3508_ChangeMotorId(&motor1, g_flash_data.led_flash_count);
 
   // 3. 黄灯回到常态（呼吸模式）
   BSP_LED_Status(LED_YELLOW, LED_BREATH);

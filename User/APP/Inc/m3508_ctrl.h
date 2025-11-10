@@ -63,7 +63,8 @@ void M3508_ManagerInit(M3508_Handle_t *motors[], uint8_t count);
 // 初始化单个电机
 void M3508_Init(M3508_Handle_t *motor, uint8_t id,
                 void (*can_send)(uint16_t, uint8_t *));
-
+// 在运行时更改电机句柄对应的电机ID
+uint8_t M3508_ChangeMotorId(M3508_Handle_t *motor, uint8_t new_id);
 // 设置控制模式
 void M3508_SetMode(M3508_Handle_t *motor, M3508_Mode_t mode);
 

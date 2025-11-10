@@ -1,9 +1,6 @@
 #include "app_flash.h"
 #include <stdio.h> // For debug prints if needed
 
-// 全局数据结构实例
-App_Flash_Data_t g_flash_data;
-
 /**
  * @brief 从 Flash 读取数据并加载到全局变量 g_flash_data
  */

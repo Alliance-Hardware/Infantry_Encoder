@@ -22,6 +22,8 @@
 
 #endif
 
+// 全局数据结构实例
+App_Flash_Data_t g_flash_data;
 // 编码器句柄
 KTH7823_HandleTypeDef henc1;
 float encoder_angle_deg;
@@ -68,6 +70,7 @@ void App_Main_Init(void) {
 
   */
   App_Flash_Init();
+  M3508_ChangeMotorId(&motor1, g_flash_data.led_flash_count);
   // 初始化 LED 硬件
   BSP_BreathLED_Init();
   BSP_BreathLED_InitConfig();
