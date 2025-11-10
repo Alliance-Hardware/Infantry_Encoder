@@ -34,9 +34,9 @@ static void Key_Logic_ExitCountingMode(uint8_t event_triggered) {
     // 配置闪烁：最多显示 10 次点按
     LED_CountedFlash_Config_t flash_cfg = {
         .flash_count = (g_tap_count > 10) ? 10 : (uint16_t)g_tap_count,
-        .flash_on_time = 150,  // 亮 150ms
-        .flash_off_time = 150, // 灭 150ms
-        .cycle_off_time = 1500 // 每次闪烁循环后，熄灭 1.5 秒
+        .flash_on_time = 100,  // 亮 150ms
+        .flash_off_time = 100, // 灭 150ms
+        .cycle_off_time = 1000 // 每次闪烁循环后，熄灭 1.5 秒
     };
     // 绿灯按照设置模式中按键按下的次数周期性闪烁
     BSP_LED_SetCountedFlash(LED_GREEN, &flash_cfg);

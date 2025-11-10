@@ -8,10 +8,12 @@
 //
 #include "app_main.h"
 #include "bsp_can.h"
+#include "bsp_flash.h"
 #include "bsp_led.h"
 #include "key_logic.h"
 #include "kth7823.h"
 #include "m3508_ctrl.h"
+#include <stdint.h>
 
 //
 #ifndef MOTOR_CTRL_DT
@@ -32,10 +34,12 @@ static void m3508_can_send(uint16_t id, uint8_t *data) {
   BSP_CAN_SendMsg(&hcan2, id, data); // 注册现有CAN发送函数
 }
 
-float motor_target = 100.0f;
-float smooth_target = 0.0f;
+float motor_target = 1.0f;
 //
-
+float flash_test_data[10] = {0.0f, 114.0f, 541.0f};
+uint8_t flash_read;
+uint8_t flash_write;
+//
 /*
   应用主初始化函数
 */
@@ -62,7 +66,13 @@ void App_Main_Init(void) {
                                 .integral_limit = 60.0f};
   M3508_SetPIDParams(&motor1, &speed_pid, &pos_pid);
   //
-  M3508_SetMode(&motor1, M3508_MODE_SPEED);
+  M3508_SetMode(&motor1, M3508_MODE_CURRENT);
+  /*
+
+  */
+  BSP_Flash_Init();
+  BSP_Flash_Read(FLASH_USER_START_ADDR, flash_test_data,
+                 sizeof(flash_test_data));
   // 初始化 LED 硬件
   BSP_BreathLED_Init();
   BSP_BreathLED_InitConfig();
@@ -78,6 +88,27 @@ void App_Main_Init(void) {
 */
 void App_Main_Loop(void) {
   //
+  if (flash_write) {
+    float flash_write_data[10] = {111.0f, 114.0f, 541.0f};
+    Flash_Status status;
+
+    // FIX: 在写入之前，必须先擦除 Flash 页面
+    // 擦除从 FLASH_USER_START_ADDR 开始的页面
+    BSP_Flash_ErasePage(FLASH_USER_START_PAGE);
+
+    status = BSP_Flash_Write(FLASH_USER_START_ADDR, flash_write_data,
+                             sizeof(flash_write_data));
+
+    // 这里可以添加打印或 LED 指示来检查写入状态 (status)
+    // if (status != FLASH_OK) { /* 写入失败处理 */ }
+
+    flash_write = 0;
+  }
+  if (flash_read) {
+    BSP_Flash_Read(FLASH_USER_START_ADDR, flash_test_data,
+                   sizeof(flash_test_data));
+    flash_read = 0;
+  }
 }
 /**
  * @brief  定时器中断回调函数
