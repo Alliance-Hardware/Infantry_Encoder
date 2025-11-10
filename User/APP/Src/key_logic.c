@@ -1,4 +1,5 @@
 #include "key_logic.h"
+#include "app_flash.h"
 #include "bsp_key.h"
 #include "bsp_led.h"
 #include "main.h" // 引入 HAL_GetTick()
@@ -55,7 +56,9 @@ static void Key_Logic_ExitCountingMode(uint8_t event_triggered) {
 
   // 2. 切换回正常模式
   g_app_mode = KEY_MODE_NORMAL;
+  App_Flash_WriteData(g_tap_count);
   g_tap_count = 0; // 清零计数器
+  App_Flash_ReadAndLoad();
 
   // 3. 黄灯回到常态（呼吸模式）
   BSP_LED_Status(LED_YELLOW, LED_BREATH);
@@ -84,11 +87,11 @@ void Key_Logic_Init(void) {
 
   // 1. 设置黄灯初始为呼吸模式（常态指示）
   BSP_LED_Status(LED_YELLOW, LED_BREATH);
-  BSP_LED_SetBrightnessLevel(LED_YELLOW, 80); // 呼吸峰值亮度
-
+  BSP_LED_SetBrightnessLevel(LED_YELLOW, 100); // 呼吸峰值亮度
+  App_Flash_GetLedFlashCount();
   // 2. 设置绿灯默认状态为 1s 闪烁（默认常态状态）
   LED_CountedFlash_Config_t default_flash_cfg = {
-      .flash_count = 1,      // 只闪烁 1 次
+      .flash_count = g_flash_data.led_flash_count,
       .flash_on_time = 100,  // 亮 100ms
       .flash_off_time = 100, // 灭 100ms
       .cycle_off_time = 1000 // 每次闪烁循环后，熄灭 1000ms
