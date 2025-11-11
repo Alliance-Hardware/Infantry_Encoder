@@ -6,6 +6,7 @@
 #include "tim.h"
 
 //
+#include "app_canmsg_transfor.h"
 #include "app_flash.h"
 #include "app_main.h"
 #include "bsp_can.h"
@@ -36,7 +37,7 @@ static void m3508_can_send(uint16_t id, uint8_t *data) {
   BSP_CAN_SendMsg(&hcan2, id, data); // 注册现有CAN发送函数
 }
 
-float motor_target = 1.0f;
+float motor_target = 100.0f;
 //
 //
 /*
@@ -53,10 +54,10 @@ void App_Main_Init(void) {
   BSP_CAN_Init();
   M3508_ManagerInit(motors, motor_count);
   M3508_Init(&motor1, 1, m3508_can_send);
-  M3508_PID_Params_t speed_pid = {.kp = 0.0525f,
+  M3508_PID_Params_t speed_pid = {.kp = 0.05f,
                                   .ki = 0.0005f,
                                   .kd = 0.00000f,
-                                  .output_limit = 10.0f,
+                                  .output_limit = 20.0f,
                                   .integral_limit = 10.0f};
   M3508_PID_Params_t pos_pid = {.kp = 1.8f,
                                 .ki = 0.0f,
@@ -65,7 +66,7 @@ void App_Main_Init(void) {
                                 .integral_limit = 60.0f};
   M3508_SetPIDParams(&motor1, &speed_pid, &pos_pid);
   //
-  M3508_SetMode(&motor1, M3508_MODE_CURRENT);
+  M3508_SetMode(&motor1, M3508_MODE_SPEED);
   /*
 
   */
@@ -101,7 +102,7 @@ void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim) {
     //
     M3508_SetTarget(&motor1, motor_target);
     M3508_PIDCalculate();
-    M3508_SendAll();
+    // M3508_SendAll();
   } else if (htim->Instance == TIM6) {
     Key_Logic_Task();
   }

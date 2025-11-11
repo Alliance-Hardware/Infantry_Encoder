@@ -24,6 +24,8 @@
 #define KTH7823_CW 1  /* 顺时针 */
 #define KTH7823_CCW 0 /* 逆时针 */
 
+#define KTH7823_MAX_ANGLE 65536U /* 16-bit 分辨率对应的最大角度值 */
+#define KTH7823_MAX_ANGLE_DEG 360.0f /* 对应的最大角度值 (度) */
 /* ========== 设备结构体 ========== */
 typedef struct {
   SPI_HandleTypeDef *hspi;

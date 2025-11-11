@@ -1,12 +1,22 @@
 // HAL & C
+#include "app_flash.h"
 #include "can.h" // 替换 fdcan.h
 #include "main.h"
 #include "string.h"
 // USER
 #include "bsp_can.h"
+#include "float_converter.h"
+#include "kth7823.h"
 #include "m3508_ctrl.h"
-// FDCAN 特有的终端电阻开关已移除
 
+// 目标 ID
+#define TARGET_ID_1 0x1FF // 511
+#define TARGET_ID_2 0x200 // 512
+//
+extern float encoder_angle_deg;
+//
+CAN_RxHeaderTypeDef can1_rx_header;
+CAN_RxHeaderTypeDef can2_rx_header;
 /* ---------- CAN1 配置 ---------- */
 CAN_RxFrame_TypeDef Can1RxFrame;
 CAN_TxFrame_TypeDef Can1TxFrame = {
@@ -36,17 +46,35 @@ CAN_TxFrame_TypeDef Can2TxFrame = {
 static void CAN1_Filter_Config(void) {
   CAN_FilterTypeDef Can1_FilterConfig;
 
-  Can1_FilterConfig.FilterBank = 0; // CAN1 使用 Filter Bank 0
-  Can1_FilterConfig.FilterMode = CAN_FILTERMODE_IDMASK; // 屏蔽模式
-  Can1_FilterConfig.FilterScale = CAN_FILTERSCALE_32BIT;
-  Can1_FilterConfig.FilterIdHigh = 0x0000; // 过滤器 ID
-  Can1_FilterConfig.FilterIdLow = 0x0000;
-  Can1_FilterConfig.FilterMaskIdHigh = 0x0000; // 屏蔽码（全 0 接收所有 ID）
+  // --- 关键修改：切换到 16 位列表模式 (ID LIST MODE) ---
+  // 16位列表模式可以配置 4 个独立的 ID，用于精确匹配两个目标 ID。
+
+  Can1_FilterConfig.FilterBank = 0;
+  Can1_FilterConfig.FilterMode = CAN_FILTERMODE_IDLIST; // 列表模式
+  Can1_FilterConfig.FilterScale =
+      CAN_FILTERSCALE_16BIT; // 16 位尺度 (两个 ID 槽位)
+
+  // ID 映射规则: StdID << 5
+
+  // FilterIdHigh (ID1): 0x1FF << 5 = 0x3FE0
+  // 匹配 0x1FF
+  Can1_FilterConfig.FilterIdHigh = 0x3FE0;
+
+  // FilterIdLow (ID2): 0x200 << 5 = 0x4000
+  // 匹配 0x200
+  Can1_FilterConfig.FilterIdLow = 0x4000;
+
+  // FilterMaskIdHigh 和 FilterMaskIdLow 在列表模式下用作 ID 3 和 ID 4。
+  // 将它们配置为 0x0000，除非收到 ID=0 的消息，否则不会匹配。
+  // 为了更安全地防止其他 ID 误匹配，也可以将它们设置为一个永远不会被发送的 ID
+  // (例如 0xFFFF)。 这里保持 0x0000 以兼容 HAL 库的默认行为，但仅 0x1FF 和
+  // 0x200 会触发。
+  Can1_FilterConfig.FilterMaskIdHigh = 0x0000;
   Can1_FilterConfig.FilterMaskIdLow = 0x0000;
-  Can1_FilterConfig.FilterFIFOAssignment = CAN_RX_FIFO0; // 接收到 FIFO0
+
+  Can1_FilterConfig.FilterFIFOAssignment = CAN_RX_FIFO0;
   Can1_FilterConfig.FilterActivation = ENABLE;
-  Can1_FilterConfig.SlaveStartFilterBank =
-      14; // 从属 CAN2 的滤波器起始号 (F105)
+  Can1_FilterConfig.SlaveStartFilterBank = 14;
 
   if (HAL_CAN_ConfigFilter(&hcan1, &Can1_FilterConfig) != HAL_OK) {
     Error_Handler();
@@ -139,13 +167,21 @@ void BSP_CAN_SendMsg(CAN_HandleTypeDef *hcan, uint16_t id, uint8_t *tx_data) {
 void HAL_CAN_RxFifo0MsgPendingCallback(CAN_HandleTypeDef *hcan) {
   if (hcan == &hcan1) {
     // 处理 CAN1 接收到的消息
+    uint8_t rx_data[8];
+    HAL_CAN_GetRxMessage(hcan, CAN_RX_FIFO0, &can1_rx_header, rx_data);
+    if (can1_rx_header.StdId == TARGET_ID_1 ||
+        can1_rx_header.StdId == TARGET_ID_2) {
+      // 转发到 CAN2
+      BSP_CAN_SendMsg(&hcan2, can1_rx_header.StdId, rx_data);
+    }
 
   } else if (hcan == &hcan2) {
     // 处理 CAN2 接收到的消息
-    CAN_RxHeaderTypeDef rx_header;
     uint8_t rx_data[8];
-
-    HAL_CAN_GetRxMessage(hcan, CAN_RX_FIFO0, &rx_header, rx_data);
-    M3508_CAN_RxCallback(rx_header.StdId, rx_data); // 传入标识符和数据
+    HAL_CAN_GetRxMessage(hcan, CAN_RX_FIFO0, &can2_rx_header, rx_data);
+    M3508_CAN_RxCallback(can2_rx_header.StdId, rx_data); // 传入标识符和数据
+    float_to_uint16_scaled(encoder_angle_deg, KTH7823_MAX_ANGLE_DEG,
+                           &rx_data[6]);
+    BSP_CAN_SendMsg(&hcan1, can2_rx_header.StdId, rx_data);
   }
 }
