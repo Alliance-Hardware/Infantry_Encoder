@@ -11,6 +11,7 @@
 #include "app_main.h"
 #include "bsp_can.h"
 #include "bsp_led.h"
+#include "float_converter.h"
 #include "key_logic.h"
 #include "kth7823.h"
 #include "m3508_ctrl.h"
@@ -52,26 +53,26 @@ void App_Main_Init(void) {
   初始化 CAN 总线和电机
   */
   BSP_CAN_Init();
-  M3508_ManagerInit(motors, motor_count);
-  M3508_Init(&motor1, 1, m3508_can_send);
-  M3508_PID_Params_t speed_pid = {.kp = 0.05f,
-                                  .ki = 0.0005f,
-                                  .kd = 0.00000f,
-                                  .output_limit = 20.0f,
-                                  .integral_limit = 10.0f};
-  M3508_PID_Params_t pos_pid = {.kp = 1.8f,
-                                .ki = 0.0f,
-                                .kd = 0.06f,
-                                .output_limit = 5000.0f,
-                                .integral_limit = 60.0f};
-  M3508_SetPIDParams(&motor1, &speed_pid, &pos_pid);
+  // M3508_ManagerInit(motors, motor_count);
+  // M3508_Init(&motor1, 1, m3508_can_send);
+  // M3508_PID_Params_t speed_pid = {.kp = 0.05f,
+  //                                 .ki = 0.0005f,
+  //                                 .kd = 0.00000f,
+  //                                 .output_limit = 20.0f,
+  //                                 .integral_limit = 10.0f};
+  // M3508_PID_Params_t pos_pid = {.kp = 1.8f,
+  //                               .ki = 0.0f,
+  //                               .kd = 0.06f,
+  //                               .output_limit = 5000.0f,
+  //                               .integral_limit = 60.0f};
+  // M3508_SetPIDParams(&motor1, &speed_pid, &pos_pid);
   //
-  M3508_SetMode(&motor1, M3508_MODE_SPEED);
+  // M3508_SetMode(&motor1, M3508_MODE_SPEED);
   /*
 
   */
   App_Flash_Init();
-  M3508_ChangeMotorId(&motor1, g_flash_data.led_flash_count);
+  // M3508_ChangeMotorId(&motor1, g_flash_data.led_flash_count);
   // 初始化 LED 硬件
   BSP_BreathLED_Init();
   BSP_BreathLED_InitConfig();
@@ -97,12 +98,15 @@ void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim) {
   if (htim->Instance == TIM1) {
     // TIM1 中断（1ms周期）用于更新LED状态机
     BSP_LED_Update();
+    // 发送
+    uint8_t tx_data[8] = {0};
+    float_to_uint16_scaled(encoder_angle_deg, KTH7823_MAX_ANGLE_DEG,
+                           &tx_data[6]);
+    BSP_CAN_SendMsg(&hcan1, 0x200, tx_data);
+    BSP_CAN_SendMsg(&hcan2, 0x200, tx_data);
+    //
   } else if (htim->Instance == TIM3) {
     KTH7823_ReadAngle(&henc1, &encoder_angle_deg);
-    //
-    M3508_SetTarget(&motor1, motor_target);
-    M3508_PIDCalculate();
-    // M3508_SendAll();
   } else if (htim->Instance == TIM6) {
     Key_Logic_Task();
   }
