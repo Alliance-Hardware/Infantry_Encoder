@@ -102,8 +102,8 @@ void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim) {
     uint8_t tx_data[8] = {0};
     float_to_uint16_scaled(encoder_angle_deg, KTH7823_MAX_ANGLE_DEG,
                            &tx_data[6]);
-    BSP_CAN_SendMsg(&hcan1, 0x200, tx_data);
-    BSP_CAN_SendMsg(&hcan2, 0x200, tx_data);
+    BSP_CAN_SendMsg(&hcan1, 0x205, tx_data);
+    BSP_CAN_SendMsg(&hcan2, 0x205, tx_data);
     //
   } else if (htim->Instance == TIM3) {
     KTH7823_ReadAngle(&henc1, &encoder_angle_deg);

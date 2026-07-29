@@ -76,10 +76,16 @@ target_link_libraries(${CMAKE_PROJECT_NAME}
     # Add user defined libraries
 )
 # 生成 HEX 和 BIN 文件，方便 JLink / OpenOCD / ST-LINK 烧录
-find_program(CMAKE_OBJCOPY arm-none-eabi-objcopy REQUIRED)
+# 从编译器路径推导工具链目录，确保找到 objcopy（即使不在 PATH 中）
+get_filename_component(ARM_TOOLCHAIN_DIR "${CMAKE_C_COMPILER}" DIRECTORY)
+find_program(ARM_OBJCOPY arm-none-eabi-objcopy
+    PATHS "${ARM_TOOLCHAIN_DIR}"
+    NO_DEFAULT_PATH
+    REQUIRED
+)
 
 add_custom_command(TARGET ${CMAKE_PROJECT_NAME} POST_BUILD
-    COMMAND ${CMAKE_OBJCOPY} -O ihex $<TARGET_FILE:${CMAKE_PROJECT_NAME}> ${CMAKE_PROJECT_NAME}.hex
-    COMMAND ${CMAKE_OBJCOPY} -O binary $<TARGET_FILE:${CMAKE_PROJECT_NAME}> ${CMAKE_PROJECT_NAME}.bin
+    COMMAND ${ARM_OBJCOPY} -O ihex $<TARGET_FILE:${CMAKE_PROJECT_NAME}> ${CMAKE_PROJECT_NAME}.hex
+    COMMAND ${ARM_OBJCOPY} -O binary $<TARGET_FILE:${CMAKE_PROJECT_NAME}> ${CMAKE_PROJECT_NAME}.bin
     COMMENT "Generating HEX and BIN files"
 )

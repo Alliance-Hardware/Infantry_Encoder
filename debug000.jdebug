@@ -4,9 +4,9 @@
 *                         www.segger.com                             *
 **********************************************************************
 
-File          : D:/Codes/Infantry_Encoder/debug000.jdebug
-Created       : 8 Nov 2025 01:38
-Ozone Version : V3.34
+File          : 
+Created       : 13. Jul 2026 15:05
+Ozone Version : V3.40j
 */
 
 /*********************************************************************
@@ -24,7 +24,7 @@ void OnProjectLoad (void) {
   //
   Project.AddPathSubstitute ("D:/Codes/Infantry_Encoder", "$(ProjectDir)");
   Project.AddPathSubstitute ("d:/codes/infantry_encoder", "$(ProjectDir)");
-  Project.SetDevice ("STM32F105RB");
+  Project.SetDevice ("STM32F103CB");
   Project.SetHostIF ("USB", "");
   Project.SetTargetIF ("SWD");
   Project.SetTIFSpeed ("4 MHz");
@@ -309,6 +309,19 @@ void AfterTargetDownload (void) {
 **********************************************************************
 */
 //void AfterProjectLoad (void) {
+//}
+
+/*********************************************************************
+*
+*       OnDebugStartBreakSymbolReached
+*
+* Function description
+*   Called when program execution has reached/passed
+*   the symbol to be breaked at during debug start. Optional.
+*
+**********************************************************************
+*/
+//void OnDebugStartBreakSymReached (void) {
 //}
 
 /*********************************************************************

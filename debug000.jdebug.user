@@ -1,44 +1,30 @@
 
 
-
-Breakpoint=D:/Codes/Infantry_Encoder/User/APP/Src/key_logic.c:45:5, State=BP_STATE_DISABLED
-Breakpoint=D:/Codes/Infantry_Encoder/User/APP/Src/key_logic.c:50:31, State=BP_STATE_DISABLED
-Breakpoint=D:/Codes/Infantry_Encoder/User/APP/Src/key_logic.c:56:5, State=BP_STATE_DISABLED
-Breakpoint=D:/Codes/Infantry_Encoder/Core/Src/main.c:100, State=BP_STATE_DISABLED
 GraphedExpression="encoder_angle_deg", Color=#e56a6f
-GraphedExpression="((motor1).feedback).speed", DisplayFormat=DISPLAY_FORMAT_DEC, Color=#35792b, Show=0
-GraphedExpression="g_tap_count", Color=#769dda, Show=0
-GraphedExpression="((motor1).feedback).current", DisplayFormat=DISPLAY_FORMAT_DEC, Color=#b14f0d, Show=0
-OpenDocument="main.c", FilePath="D:/Codes/Infantry_Encoder/Core/Src/main.c", Line=53
-OpenDocument="m3508_ctrl.c", FilePath="D:/Codes/Infantry_Encoder/User/APP/Src/m3508_ctrl.c", Line=226
-OpenDocument="app_flash.c", FilePath="D:/Codes/Infantry_Encoder/User/APP/Src/app_flash.c", Line=0
-OpenDocument="app_main.c", FilePath="D:/Codes/Infantry_Encoder/User/APP/Src/app_main.c", Line=54
-OpenDocument="startup_stm32f105xc.s", FilePath="D:/Codes/Infantry_Encoder/startup_stm32f105xc.s", Line=49
-OpenDocument="key_logic.c", FilePath="D:/Codes/Infantry_Encoder/User/APP/Src/key_logic.c", Line=0
-OpenDocument="bsp_key.c", FilePath="D:/Codes/Infantry_Encoder/User/BSP/Src/bsp_key.c", Line=14
-OpenDocument="stm32f1xx_it.c", FilePath="D:/Codes/Infantry_Encoder/Core/Src/stm32f1xx_it.c", Line=255
-OpenDocument="bsp_can.c", FilePath="D:/Codes/Infantry_Encoder/User/BSP/Src/bsp_can.c", Line=93
+OpenDocument="stm32f1xx_it.c", FilePath="D:/Codes/Infantry_Encoder/Core/Src/stm32f1xx_it.c", Line=70
+OpenDocument="startup_stm32f105xc.s", FilePath="D:/Codes/Infantry_Encoder/startup_stm32f105xc.s", Line=44
+OpenDocument="app_main.c", FilePath="D:/Codes/Infantry_Encoder/User/APP/Src/app_main.c", Line=35
+OpenDocument="main.c", FilePath="D:/Codes/Infantry_Encoder/Core/Src/main.c", Line=116
 OpenToolbar="Debug", Floating=0, x=0, y=0
-OpenWindow="Registers 1", DockArea=RIGHT, x=0, y=1, w=306, h=816, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, FilteredItems=[], RefreshRate=1
-OpenWindow="Source Files", DockArea=LEFT, x=0, y=0, w=1476, h=824, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
-OpenWindow="Disassembly", DockArea=RIGHT, x=0, y=0, w=306, h=826, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
-OpenWindow="Memory 1", DockArea=BOTTOM, x=3, y=0, w=425, h=338, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, EditorAddress=0x20000758
-OpenWindow="Watched Data 1", DockArea=LEFT, x=0, y=1, w=1476, h=818, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
-OpenWindow="Data Sampling", DockArea=BOTTOM, x=2, y=0, w=1305, h=338, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, VisibleTab=0, UniformSampleSpacing=0
-OpenWindow="Timeline", DockArea=BOTTOM, x=1, y=0, w=773, h=338, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=1, DataPaneShown=1, PowerPaneShown=0, CodePaneShown=0, PinCursor="Cursor Movable", TimePerDiv="1 s / Div", TimeStampFormat="Time", DataGraphDrawAsPoints=0, DataGraphLegendShown=1, DataGraphUniformSampleSpacing=0, DataGraphLegendPosition="426;0", DataGraphShowNamesAtCursor=0, PowerGraphDrawAsPoints=0, PowerGraphLegendShown=0, PowerGraphAvgFilterTime=Off, PowerGraphAvgFilterLen=Off, PowerGraphUniformSampleSpacing=0, PowerGraphLegendPosition="70;20", CodeGraphLegendShown=0, CodeGraphLegendPosition="80;20"
-OpenWindow="Console", DockArea=BOTTOM, x=0, y=0, w=1334, h=338, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Registers 1", DockArea=RIGHT, x=0, y=1, w=607, h=232, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, FilteredItems=[], RefreshRate=1
+OpenWindow="Source Files", DockArea=LEFT, x=0, y=0, w=644, h=941, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Disassembly", DockArea=RIGHT, x=0, y=0, w=607, h=1252, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Break & Tracepoints", DockArea=LEFT, x=0, y=2, w=644, h=248, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, VectorCatchIndexMask=254
+OpenWindow="Memory 1", DockArea=BOTTOM, x=4, y=0, w=325, h=496, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, EditorAddress=0x26666680
+OpenWindow="Watched Data 1", DockArea=LEFT, x=0, y=1, w=644, h=294, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Terminal", DockArea=BOTTOM, x=1, y=0, w=383, h=496, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Data Sampling", DockArea=BOTTOM, x=3, y=0, w=294, h=496, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, VisibleTab=0, UniformSampleSpacing=0
+OpenWindow="Timeline", DockArea=BOTTOM, x=2, y=0, w=2209, h=496, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=1, DataPaneShown=1, PowerPaneShown=0, CodePaneShown=0, PinCursor="Cursor Movable", TimePerDiv="2 ns", TimeStampFormat="Time", DataGraphDrawAsPoints=0, DataGraphLegendShown=1, DataGraphUniformSampleSpacing=0, DataGraphLegendPosition="1943;0", DataGraphShowNamesAtCursor=0, PowerGraphDrawAsPoints=0, PowerGraphLegendShown=0, PowerGraphAvgFilterTime=Off, PowerGraphAvgFilterLen=Off, PowerGraphUniformSampleSpacing=0, PowerGraphLegendPosition="1267;-69", CodeGraphLegendShown=0, CodeGraphLegendPosition="1283;0"
+OpenWindow="Console", DockArea=BOTTOM, x=0, y=0, w=625, h=496, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
 SmartViewPlugin="", Page="", Toolbar="Hidden", Window="SmartView 1"
-TableHeader="Source Files", SortCol="File", SortOrder="ASCENDING", VisibleCols=["File";"Status";"Size";"#Insts";"Path"], ColWidths=[263;100;100;100;887]
-TableHeader="Data Sampling Table", SortCol="None", SortOrder="ASCENDING", VisibleCols=["Index";"Time";" encoder_angle_deg";" ((motor1).feedback).speed";" g_tap_count";" ((motor1).feedback).current"], ColWidths=[100;100;100;100;100;100]
-TableHeader="Data Sampling Setup", SortCol="Expression", SortOrder="DESCENDING", VisibleCols=["Expression";"Type";"Value";"Min";"Max";"Average";"# Changes";"Min. Change";"Max. Change"], ColWidths=[281;144;114;100;114;114;110;126;202]
+TableHeader="Vector Catches", SortCol="", SortOrder="ASCENDING", VisibleCols=["";"Vector Catch";"Description"], ColWidths=[50;300;500]
+TableHeader="Break & Tracepoints", SortCol="", SortOrder="ASCENDING", VisibleCols=["";"Type";"Location";"Extras"], ColWidths=[100;100;126;318]
+TableHeader="Source Files", SortCol="File", SortOrder="ASCENDING", VisibleCols=["File";"Status";"Size";"#Insts";"Path"], ColWidths=[263;100;100;100;806]
+TableHeader="Data Sampling Table", SortCol="None", SortOrder="ASCENDING", VisibleCols=["Index";"Time";" encoder_angle_deg"], ColWidths=[100;100;100]
+TableHeader="Data Sampling Setup", SortCol="Expression", SortOrder="DESCENDING", VisibleCols=["Expression";"Type";"Value";"Min";"Max";"Average";"# Changes";"Min. Change";"Max. Change"], ColWidths=[281;100;100;154;164;100;110;126;126]
 TableHeader="Power Sampling", SortCol="None", SortOrder="ASCENDING", VisibleCols=["Index";"Time";"Ch 0"], ColWidths=[100;100;100]
-TableHeader="Registers 1", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Value";"Description"], ColWidths=[100;105;294]
-TableHeader="Watched Data 1", SortCol="Expression", SortOrder="ASCENDING", VisibleCols=["Expression";"Value";"Location";"Refresh"], ColWidths=[243;340;100;793]
+TableHeader="Registers 1", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Value";"Description"], ColWidths=[100;105;376]
+TableHeader="Watched Data 1", SortCol="Expression", SortOrder="ASCENDING", VisibleCols=["Expression";"Value";"Location";"Refresh"], ColWidths=[243;200;120;100]
 TableHeader="RegisterSelectionDialog", SortCol="None", SortOrder="ASCENDING", VisibleCols=[], ColWidths=[]
 TableHeader="TargetExceptionDialog", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Value";"Address";"Description"], ColWidths=[200;100;100;446]
-WatchedExpression="motor1", RefreshRate=5, Window=Watched Data 1
 WatchedExpression="encoder_angle_deg", RefreshRate=5, Window=Watched Data 1
-WatchedExpression="motor_target", RefreshRate=1, Window=Watched Data 1
-WatchedExpression="g_tap_count", RefreshRate=5, Window=Watched Data 1
-WatchedExpression="g_flash_data", RefreshRate=5, Window=Watched Data 1
-WatchedExpression="g_m3508_rxmsg_buffer", Window=Watched Data 1
